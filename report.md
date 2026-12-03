@@ -24,6 +24,8 @@
 
 ## Канбан
 
-Ссылка на доску: https://github.com/orgs/verkek/projects/1 (GitHub Projects)
+Ссылка на доску: https://github.com/users/verkek/projects/1 (GitHub Projects, шаблон Board)
 
-Статус: US-01 → US-04 → Bug Report → **Done**
+Колонки: Backlog · Ready · In progress · In review · Done
+
+Карточки: US-01…US-04, BUG-01, BUG-02 + артефакты (код/тесты/APK, Bug Report, User Stories, Отчёт) в Done.
