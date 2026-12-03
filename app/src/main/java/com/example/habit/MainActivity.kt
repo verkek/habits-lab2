@@ -4,12 +4,12 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.Button
 import android.widget.CheckBox
 import android.widget.TextView
 import androidx.activity.ComponentActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.google.android.material.button.MaterialButton
 import com.google.android.material.textfield.TextInputEditText
 import java.time.LocalDate
 import java.util.UUID
@@ -28,7 +28,7 @@ class MainActivity : ComponentActivity() {
 
         val etName = findViewById<TextInputEditText>(R.id.et_name)
         val etTime = findViewById<TextInputEditText>(R.id.et_time)
-        val btnCreate = findViewById<MaterialButton>(R.id.btn_create)
+        val btnCreate = findViewById<Button>(R.id.btn_create)
         val rv = findViewById<RecyclerView>(R.id.rv_habits)
         tvStatus = findViewById(R.id.tv_status)
 

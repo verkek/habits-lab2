@@ -12,7 +12,7 @@
    - `ReminderService` — активные напоминания на сегодня
    - `MainActivity` + RecyclerView — UI: создание привычки, чекбокс выполнения, стрик
 4. Прогнал тесты (happy path, edge cases, negative).
-5. Нашёл и задокументировал **2 бага** (BUG-01, BUG-02).
+5. Нашёл и задокументировал **3 бага** (BUG-01, BUG-02, BUG-03); BUG-03 исправлен.
 6. Поднял канбан-доску в GitHub Projects.
 
 ## Bug Report
@@ -21,6 +21,7 @@
 |----|-------|------|-----------|------|
 | BUG-01 | `HabitService.checkIn` | Дата в будущем (`today + 1`) | IllegalArgumentException | Отметка принята без проверки |
 | BUG-02 | `HabitService.createHabit` | Дубликат id | IllegalArgumentException | Вторая запись тишеперезаписывает первую |
+| BUG-03 | `MainActivity.onCreate` | Запуск приложения | Экран открывается | `ClassCastException` Button → MaterialButton; исправлено |
 
 ## Канбан
 
