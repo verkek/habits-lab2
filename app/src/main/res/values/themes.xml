@@ -1,0 +1,3 @@
+<resources>
+    <style parent="Theme.MaterialComponents.Light.NoActionBar" name="Theme.HabitTracker" />
+</resources>
